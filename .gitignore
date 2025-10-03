@@ -1,0 +1,6 @@
+# Ignore Node Modules for both projects
+blog-backend/node_modules/
+blog-frontend/node_modules/
+
+# Ignore local environment files for both projects
+blog-backend/.env
